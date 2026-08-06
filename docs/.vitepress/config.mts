@@ -10,6 +10,7 @@ export default defineConfig({
   cleanUrls: true,
   lastUpdated: true,
   head: [
+    ["link", { rel: "icon", href: "/ai-architect-road/favicon.svg", type: "image/svg+xml" }],
     ["meta", { name: "theme-color", content: "#f3eee2" }],
     ["meta", { property: "og:type", content: "website" }],
     ["meta", { property: "og:title", content: "AI 架构师之路｜连载试读" }],
@@ -25,6 +26,7 @@ export default defineConfig({
     logo: false,
     nav: [
       { text: "开始阅读", link: "/chapters/07" },
+      { text: "全书目录", link: "/contents" },
       { text: "试读说明", link: "/about" },
       { text: "GitHub", link: repositoryUrl }
     ],

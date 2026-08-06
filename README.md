@@ -3,6 +3,7 @@
 《AI 架构师之路》公开试读仓库。
 
 - 在线阅读：<https://threerocks.github.io/ai-architect-road/>
+- 全书目录：<https://threerocks.github.io/ai-architect-road/contents>
 - 当前章节：第 07、08、09 讲
 - 当前版本：试读版 0.1，不是出版终稿
 

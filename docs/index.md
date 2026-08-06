@@ -14,12 +14,13 @@ description: 从会调用工具，到能设计、治理并验收 Agent 系统。
       <p class="book-deck">从会调用工具，到能设计、治理并验收 Agent 系统。这里不卖概念，只用真实代码、事故、数字和制度，把因果讲清楚。</p>
       <div class="book-actions">
         <a class="book-action primary" href="./chapters/07">从第 07 讲开始</a>
+        <a class="book-action" href="./contents">查看全书目录</a>
         <a class="book-action" href="https://github.com/threerocks/ai-architect-road">查看 GitHub 仓库</a>
       </div>
     </div>
     <div class="book-edition">
-      <strong>3 / 27</strong>
-      <span>首批公开三讲</span>
+      <strong>3 已更新</strong>
+      <span>全书 27 讲 + 1 篇开篇词</span>
       <span>版本：试读版 0.1</span>
       <span>更新：2026-08-06</span>
     </div>
@@ -27,7 +28,7 @@ description: 从会调用工具，到能设计、治理并验收 Agent 系统。
 
   <section class="chapter-list" aria-labelledby="chapter-list-title">
     <div class="chapter-list-heading">
-      <h2 id="chapter-list-title">模块二 · 解剖</h2>
+      <h2 id="chapter-list-title">当前可读</h2>
       <p>先看运行机制，再看知识怎样进入系统，最后看它如何变成团队资产。</p>
     </div>
     <a class="chapter-card" href="./chapters/07">
@@ -53,6 +54,11 @@ description: 从会调用工具，到能设计、治理并验收 Agent 系统。
         <span>副本都能运行，经验仍然可能静默漂移。</span>
       </span>
       <span class="chapter-arrow" aria-hidden="true">→</span>
+    </a>
+    <a class="catalog-entrance" href="./contents">
+      <span>从地基、解剖、治理到造物</span>
+      <strong>查看 27 讲完整路线</strong>
+      <span aria-hidden="true">→</span>
     </a>
   </section>
 
