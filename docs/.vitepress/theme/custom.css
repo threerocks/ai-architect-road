@@ -1,0 +1,351 @@
+:root {
+  --vp-c-bg: #f3eee2;
+  --vp-c-bg-alt: #e8e0cf;
+  --vp-c-bg-soft: #ebe4d5;
+  --vp-c-text-1: #25221c;
+  --vp-c-text-2: #5c554a;
+  --vp-c-text-3: #81776a;
+  --vp-c-brand-1: #a33b20;
+  --vp-c-brand-2: #842e18;
+  --vp-c-brand-3: #6d2414;
+  --vp-c-brand-soft: rgba(163, 59, 32, 0.12);
+  --vp-c-divider: rgba(53, 47, 39, 0.18);
+  --vp-font-family-base: "Songti SC", "Source Han Serif SC", "Noto Serif CJK SC", serif;
+  --vp-font-family-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --vp-layout-max-width: 1480px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    linear-gradient(rgba(243, 238, 226, 0.94), rgba(243, 238, 226, 0.94)),
+    repeating-linear-gradient(0deg, rgba(61, 50, 36, 0.035) 0, rgba(61, 50, 36, 0.035) 1px, transparent 1px, transparent 5px);
+}
+
+.VPNavBar,
+.VPSidebar {
+  background-color: rgba(243, 238, 226, 0.92) !important;
+  backdrop-filter: blur(14px);
+}
+
+.VPNavBarTitle .title {
+  font-family: "Kaiti SC", STKaiti, serif;
+  font-size: 18px;
+  letter-spacing: 0.08em;
+}
+
+.VPDoc .container {
+  max-width: 1240px;
+}
+
+.VPDoc .content-container {
+  max-width: 760px !important;
+}
+
+.vp-doc {
+  font-size: 17px;
+  line-height: 1.95;
+  letter-spacing: 0.015em;
+}
+
+.vp-doc h1,
+.vp-doc h2,
+.vp-doc h3 {
+  font-family: "Kaiti SC", STKaiti, "Songti SC", serif;
+  color: #211e18;
+}
+
+.vp-doc h1 {
+  margin-bottom: 32px;
+  font-size: clamp(30px, 5vw, 46px);
+  line-height: 1.28;
+  letter-spacing: -0.025em;
+}
+
+.vp-doc h2 {
+  margin-top: 64px;
+  padding-top: 20px;
+  border-top: 1px solid var(--vp-c-divider);
+  font-size: 27px;
+}
+
+.vp-doc p {
+  margin: 22px 0;
+}
+
+.vp-doc blockquote {
+  border-left: 3px solid var(--vp-c-brand-1);
+  background: rgba(255, 252, 245, 0.58);
+  padding: 12px 20px;
+}
+
+.vp-doc code {
+  border: 1px solid rgba(105, 91, 71, 0.14);
+}
+
+.vp-doc div[class*="language-"] {
+  border: 1px solid rgba(66, 57, 45, 0.18);
+  box-shadow: 0 18px 38px rgba(65, 50, 31, 0.08);
+}
+
+.book-home {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 76px 28px 96px;
+}
+
+.book-masthead {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 240px;
+  gap: 56px;
+  align-items: end;
+  padding: 72px 0 64px;
+  border-top: 1px solid var(--vp-c-divider);
+  border-bottom: 1px solid var(--vp-c-divider);
+}
+
+.book-masthead::before {
+  content: "07—09";
+  position: absolute;
+  top: 26px;
+  right: 0;
+  color: rgba(75, 63, 48, 0.1);
+  font-family: Georgia, serif;
+  font-size: clamp(72px, 14vw, 150px);
+  line-height: 1;
+  letter-spacing: -0.08em;
+}
+
+.book-kicker {
+  display: inline-flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 28px;
+  color: var(--vp-c-brand-1);
+  font-family: var(--vp-font-family-mono);
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.book-kicker::before {
+  width: 36px;
+  height: 1px;
+  background: currentColor;
+  content: "";
+}
+
+.book-title {
+  max-width: 760px;
+  margin: 0;
+  font-family: "Kaiti SC", STKaiti, serif;
+  font-size: clamp(52px, 9vw, 98px);
+  font-weight: 600;
+  line-height: 1.02;
+  letter-spacing: -0.055em;
+}
+
+.book-deck {
+  max-width: 700px;
+  margin: 32px 0 0;
+  color: var(--vp-c-text-2);
+  font-size: clamp(18px, 2.6vw, 24px);
+  line-height: 1.75;
+}
+
+.book-edition {
+  position: relative;
+  z-index: 1;
+  padding-left: 22px;
+  border-left: 3px solid var(--vp-c-brand-1);
+}
+
+.book-edition strong,
+.book-edition span {
+  display: block;
+}
+
+.book-edition strong {
+  margin-bottom: 8px;
+  font-size: 34px;
+}
+
+.book-edition span {
+  color: var(--vp-c-text-2);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.book-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 38px;
+}
+
+.book-action {
+  display: inline-flex;
+  align-items: center;
+  min-height: 46px;
+  padding: 0 20px;
+  border: 1px solid var(--vp-c-brand-1);
+  color: var(--vp-c-brand-1) !important;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: transform 160ms ease, background 160ms ease, color 160ms ease;
+}
+
+.book-action.primary {
+  background: var(--vp-c-brand-1);
+  color: #fff8eb !important;
+}
+
+.book-action:hover {
+  transform: translateY(-2px);
+  background: var(--vp-c-brand-2);
+  color: #fff8eb !important;
+}
+
+.chapter-list {
+  margin-top: 72px;
+}
+
+.chapter-list-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 24px;
+  margin-bottom: 16px;
+}
+
+.chapter-list-heading h2 {
+  margin: 0;
+  font-family: "Kaiti SC", STKaiti, serif;
+  font-size: 34px;
+}
+
+.chapter-list-heading p {
+  margin: 0;
+  color: var(--vp-c-text-3);
+  font-size: 14px;
+}
+
+.chapter-card {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr) auto;
+  gap: 24px;
+  align-items: center;
+  padding: 28px 6px;
+  border-top: 1px solid var(--vp-c-divider);
+  color: inherit !important;
+  text-decoration: none !important;
+  transition: padding 180ms ease, background 180ms ease;
+}
+
+.chapter-card:last-child {
+  border-bottom: 1px solid var(--vp-c-divider);
+}
+
+.chapter-card:hover {
+  padding-right: 18px;
+  padding-left: 18px;
+  background: rgba(255, 250, 239, 0.5);
+}
+
+.chapter-number {
+  color: var(--vp-c-brand-1);
+  font-family: Georgia, serif;
+  font-size: 30px;
+}
+
+.chapter-copy strong,
+.chapter-copy span {
+  display: block;
+}
+
+.chapter-copy strong {
+  margin-bottom: 6px;
+  font-family: "Kaiti SC", STKaiti, serif;
+  font-size: 22px;
+}
+
+.chapter-copy span {
+  color: var(--vp-c-text-2);
+  line-height: 1.65;
+}
+
+.chapter-arrow {
+  color: var(--vp-c-brand-1);
+  font-family: Georgia, serif;
+  font-size: 26px;
+}
+
+.book-note {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px;
+  margin-top: 72px;
+  color: var(--vp-c-text-2);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.book-note strong {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--vp-c-text-1);
+}
+
+@media (max-width: 760px) {
+  .book-home {
+    padding: 36px 20px 72px;
+  }
+
+  .book-masthead {
+    grid-template-columns: 1fr;
+    gap: 34px;
+    padding: 54px 0 42px;
+  }
+
+  .book-masthead::before {
+    top: 20px;
+    font-size: 72px;
+  }
+
+  .book-title {
+    font-size: 54px;
+  }
+
+  .chapter-list-heading,
+  .book-note {
+    display: block;
+  }
+
+  .chapter-list-heading p {
+    margin-top: 8px;
+  }
+
+  .chapter-card {
+    grid-template-columns: 48px minmax(0, 1fr) 18px;
+    gap: 12px;
+  }
+
+  .book-note > div + div {
+    margin-top: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .book-action,
+  .chapter-card {
+    transition: none;
+  }
+}
