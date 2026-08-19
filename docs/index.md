@@ -21,8 +21,8 @@ description: 从会调用工具，到能设计、治理并验收 Agent 系统。
     <div class="book-edition">
       <strong>3 已更新</strong>
       <span>全书 27 讲 + 1 篇开篇词</span>
-      <span>版本：试读版 0.1</span>
-      <span>更新：2026-08-06</span>
+      <span>版本：试读版 0.2</span>
+      <span>更新：2026-08-19</span>
     </div>
   </section>
 
